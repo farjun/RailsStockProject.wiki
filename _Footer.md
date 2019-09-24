@@ -1,18 +1,23 @@
-The response below is a JSON format for Apple's stocks, and the API call : https://cloud.iexapis.com/stable/tops?token=pk_d46ee2846bd04e579e819d8b62b174fe&symbols=aapl 
+The response below is a JSON format for Apple's stocks,we used different API:https://financialmodelingprep.com/api/v3/company/profile/AAPL . all the fields exist except the Top-Rank.
 
-[
-    {
-        "symbol": "AAPL",
-        "sector": "electronictechnology",
-        "securityType": "cs",
-        "bidPrice": 0,
-        "bidSize": 0,
-        "askPrice": 0,
-        "askSize": 0,
-        "lastUpdated": 1569269056837,
-        "lastSalePrice": 218.75,
-        "lastSaleSize": 120,
-        "lastSaleTime": 1569269015839,
-        "volume": 276746
-    }
-]
+{
+  "symbol" : "AAPL",
+  "profile" : {
+    "price" : 220.76,
+    "beta" : "1.139593",
+    "volAvg" : "36724977",
+    "mktCap" : "1090573773990.00",
+    "lastDiv" : "2.92",
+    "range" : "142-233.47",
+    "changes" : 0.08,
+    "changesPercentage" : "(+0.04%)",
+    "companyName" : "Apple Inc.",
+    "exchange" : "Nasdaq Global Select",
+    "industry" : "Computer Hardware",
+    "website" : "http://www.apple.com",
+    "description" : "Apple Inc is designs, manufactures and markets mobile communication and media devices and personal computers, and sells a variety of related software, services, accessories, networking solutions and third-party digital content and applications.",
+    "ceo" : "Timothy D. Cook",
+    "sector" : "Technology",
+    "image" : "https://financialmodelingprep.com/images-New-jpg/AAPL.jpg"
+  }
+}

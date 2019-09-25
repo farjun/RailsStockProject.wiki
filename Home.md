@@ -9,3 +9,11 @@ Majd + Muahmmed –
 4.      Persist the data to SQL. 
 5.	Develop a simple API to read from our DB to python. 
 6.      Document the work that was done.
+
+Account system:
+1.	Account is not a bank account, but a profile (user account). 
+2.	Again – see if there is any code supporting this, detail what is needed.
+3.	Create a data model (preferred in visio but mot a must) to support the account system, i.e. what tables, fields, field types are required. 
+4.	How to store passwords and users (credentials).
+5.	How to connect to the UI – either by existing code or new.
+

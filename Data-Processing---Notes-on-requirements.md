@@ -1,10 +1,12 @@
-1st:
+## **First - Metadata:**
 
-Metadata --> Multiple APIS contains the required metadata: 
-Change over time : (Historic) `/stock/{symbol}/chart/{range}/{date}`
+#### _Multiple APIs contains the required metadata:_
+
+Change over time : (Historic) --> `/stock/{symbol}/chart/{range}/{date}`
+
 Currency : (Dividends) --> `/stock/{symbol}/dividends/{range}`
-Multiple attributes can be fetched using APIs exists in the docs 
-of `https://iexcloud.io/console/tokens`
-----------------------
 
+#### _Multiple attributes can be fetched using APIs exists in the docs:_
+
+of `https://iexcloud.io/console/tokens`
 

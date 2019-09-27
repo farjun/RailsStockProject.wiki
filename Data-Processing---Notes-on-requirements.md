@@ -24,6 +24,8 @@ _We need to make sure that we are getting (Change over time) the right way (Mean
 ## **Fifth - Comparing two stocks:**
 _it suppose to be an easy task_
 
+Note: check the stock's graph
+
 
 
 
